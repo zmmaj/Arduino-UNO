@@ -1,0 +1,3 @@
+50 usb&vendor=0x1a86&product=0x7523
+50 usb&vendor=0x1a86&product=0x7522
+50 usb&vendor=0x1a86&product=0x5523
